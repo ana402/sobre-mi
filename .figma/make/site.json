@@ -1,0 +1,12 @@
+{
+  "title": "All about me! · Ana Sofía Vizcardo Gómez",
+  "description": "Explora el scrapbook interactivo de Ana Sofía: su historia, formación, carrera, personas queridas, hobbies y sueños.",
+  "language": "es",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

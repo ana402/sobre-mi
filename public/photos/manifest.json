@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-08T15:59:29.025Z",
+  "photos": {
+    "people-bonitos-recuerdos": {
+      "file": "people-bonitos-recuerdos.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    },
+    "people-familia": {
+      "file": "people-familia.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    },
+    "people-mis-amigos": {
+      "file": "people-mis-amigos.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    },
+    "people-nuevos-lugares": {
+      "file": "people-nuevos-lugares.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    },
+    "portada-principal": {
+      "file": "portada-principal.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    },
+    "portada-recuerdo": {
+      "file": "portada-recuerdo.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    },
+    "story-sofi": {
+      "file": "story-sofi.jpg",
+      "x": 50,
+      "y": 50,
+      "zoom": 1
+    }
+  }
+}
